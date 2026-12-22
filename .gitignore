@@ -1,0 +1,9 @@
+# Work data holds secrets from the Gitea dump; never commit it.
+/work/
+*.pgdump
+*.tar.zst
+gitea-db.sql
+__pycache__/
+.venv/
+.pytest_cache/
+dist/

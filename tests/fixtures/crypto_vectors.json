@@ -1,0 +1,246 @@
+{
+ "gitea": [
+  {
+   "Key": "g2f-test-key-1",
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Totp": "oc05R1wsyeazcuU/xbT16gho4j3IZ3gpINEaH5DeqJZPiYHkHsHhfA==",
+   "Secret": "e61a9357516310a1a5eac89008b5d31f6f5e8253b5ad0196ca4f8c0f6cc6dbe5649764eb569952c3"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Plain": "line1\r\nline2",
+   "Totp": "VxEi10ygVPuR7JIX6kPSAC4JmAZTS4fVoCz/U/VgayU=",
+   "Secret": "1becaf0d53d65c5b11416ab948b2b1bfb404885b502b4dd0a0ad45c4453d08df"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Plain": "Bearer abc.def",
+   "Totp": "wtT4NSK2yUeYDg8FlI3bVGGw1szMwKzeuEycsJqY9hi/iOLy",
+   "Secret": "8ee9f6edd2508648a05cb1f229e8f0f00c80d2d71ee5b4a84e9d15dee0134fe640649cca"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Plain": "",
+   "Totp": "NkX61TUQ7cd6sY0G+taGvQ==",
+   "Secret": "f3ae2058afd65c8c5d800c4f20078142"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Totp": "Kp35weV8aUn33ZKAHHwvpt+RKq6e9wyskjKJiPG+BVhGHnBUXoJxDg==",
+   "Secret": "a27b9eab8ea0e5408f80babf90224e65129b0ac6ebcbda44b2640b6c4b9a204085959a768c8266c0"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Plain": "line1\r\nline2",
+   "Totp": "5Y3MxqzAfa8eYdGcAHzKf4jUarX6krOxUXSt454rv2k=",
+   "Secret": "478b3b3792c9b4f7da6fbccd0f6c5e687fa1b6be2d69020674a740fee272c02a"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Plain": "Bearer abc.def",
+   "Totp": "zKjDvi7YR7U+6OqjK/qqdXHK1Rb6YwmG3By7xc7/eirKigaI",
+   "Secret": "e7b8c1e995f690f1e812e6776ed9081b8007ca64872a532f98201ad14e39ce7e607be41a"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Plain": "",
+   "Totp": "2MVyVtHhNi1zV2y1Pl0MpQ==",
+   "Secret": "56ac82046e3c37af749747b9393beb74"
+  }
+ ],
+ "forgejo": [
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "totp",
+   "Column": "secret",
+   "ID": 1,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "65012bf0c45bf7362630800bec6a03c6ce0f2acc42aec3e831f5e2f8dbd5c2b75ae51232bd3a17e38a93e251d93a864344d684edd2bf5a77"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "totp",
+   "Column": "secret",
+   "ID": 1,
+   "Plain": "line1\nline2",
+   "Cipher": "0d31b75047d771ad6b1161c6571cc40a6f8c6dd996360f432931b0bc45260f8bc35e1a41b3e394f128600db9fcaa74b9e1488e"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "totp",
+   "Column": "secret",
+   "ID": 4242,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "2223e0911cb16e262e82db9d3165a4c30beca7208314859ea3831ea2118f51737c62be70d131f1dce38252b7c84502e91b8134323248f493"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "totp",
+   "Column": "secret",
+   "ID": 4242,
+   "Plain": "line1\nline2",
+   "Cipher": "b7ab378f6ffe54dfe2eccf366b76d39f513e471e91c60408d81cca9ab1c4b194842887153f2942092cc8d4cd20c89dca0ec345"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "action_secret",
+   "Column": "data",
+   "ID": 1,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "2d688b871f49f228d6747ce3d9112c3911fb8eecce5488398437e555e30609c15a3bebda55655ce9e923aa06e46c622abccaa0616eac0962"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "action_secret",
+   "Column": "data",
+   "ID": 1,
+   "Plain": "line1\nline2",
+   "Cipher": "a96341ff8a037352762930f118a5f78cf374254e0a038fc39abf3e8d9fd0ad9af010366b5f779058cbfd640d966049297431e9"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "action_secret",
+   "Column": "data",
+   "ID": 4242,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "a02b73b392d4a4921ec10dfb7340467a6b68630d1b012e48d174cf8f9ed6b5d6f2c47f7b251fa9e4a1f2e6adbd6689fb67d70d597f112f58"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "action_secret",
+   "Column": "data",
+   "ID": 4242,
+   "Plain": "line1\nline2",
+   "Cipher": "32dd4afc1b14470bacecc92fc5bbaefd63a92d07e4eca3035c45ac00b6f7357c7b6a1153af8ba0b0511f0b60b6b774bc1fab00"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "webhook",
+   "Column": "header_authorization_encrypted",
+   "ID": 1,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "0524b37676855ebf5ba33d90b83094cf1bc4c39a5d1f7debeb8c761c047ea9e60568f29c61fe529b63430a7dbd90f17139d10f2d5199dd5d"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "webhook",
+   "Column": "header_authorization_encrypted",
+   "ID": 1,
+   "Plain": "line1\nline2",
+   "Cipher": "6332e0a08d26777e772a806b6591e0f0d8d3dc7fe43cf2ad846516b4ce523cf35e2331b29dcece0c62bd2a10f8816e79e3015f"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "webhook",
+   "Column": "header_authorization_encrypted",
+   "ID": 4242,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "fdd9d1cadaa284a5ee6a6999d1135938925c9039a4d56458b15a1e8fb648534d73e3c3a78626d1ce6783897f6b3a353bf4fa3aa189bd835e"
+  },
+  {
+   "Key": "g2f-test-key-1",
+   "Context": "webhook",
+   "Column": "header_authorization_encrypted",
+   "ID": 4242,
+   "Plain": "line1\nline2",
+   "Cipher": "e64cf548523af6e92aac3ae8150ff2380bff2022b9d0d8d29ab9f1d319e3809e1a97a5976db38221fba279cf8118a4ff3ef1b8"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "totp",
+   "Column": "secret",
+   "ID": 1,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "9545f85cb4ccdd5a3428a1263b1bf4c8c0baeb68fa96a9a33e5498ac1b5a3bd065ba4d0debf1888d1fedf89c65e6f23f00d776829c68048f"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "totp",
+   "Column": "secret",
+   "ID": 1,
+   "Plain": "line1\nline2",
+   "Cipher": "0d1f8d9de6c31480020f81052c9088292350103e74cb46b698e73dbcfe7a98ef6bf54538b387349e73a73b4e80ebd77e954a9c"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "totp",
+   "Column": "secret",
+   "ID": 4242,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "152c57d4af267f818b98143b8f42f875670723fe7fed74e52db38646499f602febb4c9efac62001fe4897132499bc2ad1bdcb384db0c6e4b"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "totp",
+   "Column": "secret",
+   "ID": 4242,
+   "Plain": "line1\nline2",
+   "Cipher": "b99c295ae223659d143c27dd00150100a716f99db33721113f7807e45e097c420db7bf6fb3e66c25477f8573aef4e5506f0d81"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "action_secret",
+   "Column": "data",
+   "ID": 1,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "3f63a377aed11f4a1bd6f88caa62d1780b3512631e9b04b104f162cb9c2a5a0e086085670be8fa6bc8c9cdf6cbd6e06679cc3ee0d570d150"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "action_secret",
+   "Column": "data",
+   "ID": 1,
+   "Plain": "line1\nline2",
+   "Cipher": "545d0acfcd59b6f7274335d00173d2c03ac7ea211df7c83be3b6218ce651ab67806e659a2c67e60d721a14485682753aaf14b7"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "action_secret",
+   "Column": "data",
+   "ID": 4242,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "17815b1dd2701cc4cc9f739b68041d61f3777b1c56eddbdd42afc30a5cdc20469b16f85361785e2d5516a9008b47bc74ed47e5e7d814055b"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "action_secret",
+   "Column": "data",
+   "ID": 4242,
+   "Plain": "line1\nline2",
+   "Cipher": "fef6e4b95300313502506e1a1021eeab1862b0f01c43b510d2e4d422a08c14d93bb38904d0afe96ef5d14044d77f286945594f"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "webhook",
+   "Column": "header_authorization_encrypted",
+   "ID": 1,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "94d0d267f3dccec527d746cdd1c83d298f7a4e96e227ba1cacf7db64485d5caeb837600b217b95b79bc8f82a7e890fef9330081e6f1b7347"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "webhook",
+   "Column": "header_authorization_encrypted",
+   "ID": 1,
+   "Plain": "line1\nline2",
+   "Cipher": "c7807d53ecfa56f24ec756abfe6fac6a6f04c8fb61c0030094e885c7478dc702f5f9a938219ce3620b70de7b09f9ab00a52fd8"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "webhook",
+   "Column": "header_authorization_encrypted",
+   "ID": 4242,
+   "Plain": "JBSWY3DPEHPK3PXP",
+   "Cipher": "8f34ca1a7e66ec3e7b81d935578dcfc89c62518b108a822613df64941761948809d4048bca570c6924a0837b5aa4e4640fc5f4a8fde58d3b"
+  },
+  {
+   "Key": "!#@FDEWREWR&*(",
+   "Context": "webhook",
+   "Column": "header_authorization_encrypted",
+   "ID": 4242,
+   "Plain": "line1\nline2",
+   "Cipher": "26109bc3046d0f7838e28631f09ce107676cfcd095d19e26334d182d062d9e7783df1967b507ac07821b701e80ea7f69ff7bfa"
+  }
+ ]
+}

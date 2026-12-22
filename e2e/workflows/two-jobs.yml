@@ -1,0 +1,11 @@
+name: two-jobs.yml
+on: [push]
+jobs:
+  ok:
+    runs-on: self-hosted
+    steps:
+      - run: echo ok
+  flaky:
+    runs-on: self-hosted
+    steps:
+      - run: if wget -q -O /dev/null http://127.0.0.1:3000/acme/app/raw/branch/main/FAIL; then echo failing; exit 1; fi

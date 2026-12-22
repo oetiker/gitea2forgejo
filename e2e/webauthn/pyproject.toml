@@ -1,0 +1,6 @@
+[project]
+name = "g2f-e2e-webauthn"
+version = "0.1.0"
+description = "WebAuthn register and login against Gitea or Forgejo for the g2f end-to-end test"
+requires-python = ">=3.12"
+dependencies = ["soft-webauthn==0.1.4", "httpx==0.28.1"]

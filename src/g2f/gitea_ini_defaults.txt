@@ -1,0 +1,754 @@
+	APP_NAME	Gitea: Git with a cup of tea
+	RUN_MODE	prod
+	RUN_USER	
+	WORK_PATH	
+admin	DEFAULT_EMAIL_NOTIFICATIONS	enabled
+admin	DISABLE_REGULAR_ORG_CREATION	false
+admin	USER_DISABLED_FEATURES	
+api	DEFAULT_GIT_TREES_PER_PAGE	1000
+api	DEFAULT_MAX_BLOB_SIZE	10485760
+api	DEFAULT_MAX_RESPONSE_SIZE	104857600
+api	DEFAULT_PAGING_NUM	30
+api	ENABLE_SWAGGER	true
+api	MAX_RESPONSE_ITEMS	50
+attachment	ALLOWED_TYPES	.avif,.cpuprofile,.csv,.dmp,.docx,.fodg,.fodp,.fods,.fodt,.gif,.gz,.jpeg,.jpg,.json,.jsonc,.log,.md,.mov,.mp4,.odf,.odg,.odp,.ods,.odt,.patch,.pdf,.png,.pptx,.svg,.tgz,.txt,.webm,.webp,.xls,.xlsx,.zip
+attachment	AZURE_BLOB_ACCOUNT_KEY	
+attachment	AZURE_BLOB_ACCOUNT_NAME	
+attachment	AZURE_BLOB_BASE_PATH	attachments/
+attachment	AZURE_BLOB_CONTAINER	gitea
+attachment	AZURE_BLOB_ENDPOINT	
+attachment	ENABLED	true
+attachment	MAX_FILES	5
+attachment	MAX_SIZE	100
+attachment	MINIO_ACCESS_KEY_ID	
+attachment	MINIO_BASE_PATH	attachments/
+attachment	MINIO_BUCKET	gitea
+attachment	MINIO_BUCKET_LOOKUP_TYPE	auto
+attachment	MINIO_CHECKSUM_ALGORITHM	default
+attachment	MINIO_ENDPOINT	localhost:9000
+attachment	MINIO_IAM_ENDPOINT	
+attachment	MINIO_INSECURE_SKIP_VERIFY	false
+attachment	MINIO_LOCATION	us-east-1
+attachment	MINIO_SECRET_ACCESS_KEY	
+attachment	MINIO_USE_SSL	false
+attachment	PATH	attachments
+attachment	SERVE_DIRECT	false
+attachment	STORAGE_TYPE	local
+cache	ADAPTER	memory
+cache	HOST	
+cache	INTERVAL	60
+cache	ITEM_TTL	16h
+cache.last_commit	COMMITS_COUNT	1000
+cache.last_commit	ITEM_TTL	8760h
+camo	ALWAYS	false
+camo	ENABLED	false
+camo	HMAC_KEY	
+camo	SERVER_URL	
+cors	ALLOW_CREDENTIALS	false
+cors	ALLOW_DOMAIN	*
+cors	ENABLED	false
+cors	HEADERS	Content-Type,User-Agent
+cors	MAX_AGE	10m
+cors	METHODS	GET,HEAD,POST,PUT,PATCH,DELETE,OPTIONS
+cron	ENABLED	false
+cron	RUN_AT_START	false
+cron.archive_cleanup	ENABLED	true
+cron.archive_cleanup	NOTICE_ON_SUCCESS	false
+cron.archive_cleanup	OLDER_THAN	24h
+cron.archive_cleanup	RUN_AT_START	true
+cron.archive_cleanup	SCHEDULE	@midnight
+cron.cancel_abandoned_jobs	ENABLED	true
+cron.cancel_abandoned_jobs	NO_SUCCESS_NOTICE	false
+cron.cancel_abandoned_jobs	RUN_AT_START	false
+cron.cancel_abandoned_jobs	SCHEDULE	@every 6h
+cron.check_repo_stats	ENABLED	true
+cron.check_repo_stats	NOTICE_ON_SUCCESS	false
+cron.check_repo_stats	RUN_AT_START	true
+cron.check_repo_stats	SCHEDULE	@midnight
+cron.cleanup_actions	ENABLED	true
+cron.cleanup_actions	RUN_AT_START	true
+cron.cleanup_actions	SCHEDULE	@midnight
+cron.cleanup_hook_task_table	CLEANUP_TYPE	OlderThan
+cron.cleanup_hook_task_table	ENABLED	true
+cron.cleanup_hook_task_table	NUMBER_TO_KEEP	10
+cron.cleanup_hook_task_table	OLDER_THAN	168h
+cron.cleanup_hook_task_table	RUN_AT_START	false
+cron.cleanup_hook_task_table	SCHEDULE	@midnight
+cron.cleanup_packages	ENABLED	true
+cron.cleanup_packages	NOTICE_ON_SUCCESS	false
+cron.cleanup_packages	OLDER_THAN	24h
+cron.cleanup_packages	RUN_AT_START	true
+cron.cleanup_packages	SCHEDULE	@midnight
+cron.delete_generated_repository_avatars	ENABLED	false
+cron.delete_generated_repository_avatars	NOTICE_ON_SUCCESS	false
+cron.delete_generated_repository_avatars	RUN_AT_START	false
+cron.delete_generated_repository_avatars	SCHEDULE	@every 72h
+cron.delete_inactive_accounts	ENABLED	false
+cron.delete_inactive_accounts	NOTICE_ON_SUCCESS	false
+cron.delete_inactive_accounts	OLDER_THAN	168h
+cron.delete_inactive_accounts	RUN_AT_START	false
+cron.delete_inactive_accounts	SCHEDULE	@annually
+cron.delete_missing_repos	ENABLED	false
+cron.delete_missing_repos	NOTICE_ON_SUCCESS	false
+cron.delete_missing_repos	RUN_AT_START	false
+cron.delete_missing_repos	SCHEDULE	@every 72h
+cron.delete_old_actions	ENABLED	false
+cron.delete_old_actions	NOTICE_ON_SUCCESS	false
+cron.delete_old_actions	OLDER_THAN	8760h
+cron.delete_old_actions	RUN_AT_START	false
+cron.delete_old_actions	SCHEDULE	@every 168h
+cron.delete_old_system_notices	ENABLED	false
+cron.delete_old_system_notices	NO_SUCCESS_NOTICE	false
+cron.delete_old_system_notices	OLDER_THAN	8760h
+cron.delete_old_system_notices	RUN_AT_START	false
+cron.delete_old_system_notices	SCHEDULE	@every 168h
+cron.delete_repo_archives	ENABLED	false
+cron.delete_repo_archives	NOTICE_ON_SUCCESS	false
+cron.delete_repo_archives	RUN_AT_START	false
+cron.delete_repo_archives	SCHEDULE	@annually;
+cron.deleted_branches_cleanup	ENABLED	true
+cron.deleted_branches_cleanup	NOTICE_ON_SUCCESS	false
+cron.deleted_branches_cleanup	OLDER_THAN	24h
+cron.deleted_branches_cleanup	RUN_AT_START	true
+cron.deleted_branches_cleanup	SCHEDULE	@midnight
+cron.gc_lfs	ENABLED	false
+cron.gc_lfs	LAST_UPDATED_MORE_THAN_AGO	72h
+cron.gc_lfs	NUMBER_TO_CHECK_PER_REPO	100
+cron.gc_lfs	OLDER_THAN	168h
+cron.gc_lfs	PROPORTION_TO_CHECK_PER_REPO	0.6
+cron.gc_lfs	RUN_AT_START	false
+cron.gc_lfs	SCHEDULE	@every 24h
+cron.git_gc_repos	ARGS	
+cron.git_gc_repos	ENABLED	false
+cron.git_gc_repos	NOTICE_ON_SUCCESS	false
+cron.git_gc_repos	RUN_AT_START	false
+cron.git_gc_repos	SCHEDULE	@every 72h
+cron.git_gc_repos	TIMEOUT	60s
+cron.rebuild_issue_indexer	ENABLED	false
+cron.rebuild_issue_indexer	NO_SUCCESS_NOTICE	false
+cron.rebuild_issue_indexer	RUN_AT_START	false
+cron.rebuild_issue_indexer	SCHEDULE	@annually
+cron.reinit_missing_repos	ENABLED	false
+cron.reinit_missing_repos	NOTICE_ON_SUCCESS	false
+cron.reinit_missing_repos	RUN_AT_START	false
+cron.reinit_missing_repos	SCHEDULE	@every 72h
+cron.repo_health_check	ARGS	
+cron.repo_health_check	ENABLED	true
+cron.repo_health_check	NOTICE_ON_SUCCESS	false
+cron.repo_health_check	RUN_AT_START	false
+cron.repo_health_check	SCHEDULE	@midnight
+cron.repo_health_check	TIMEOUT	60s
+cron.resync_all_hooks	ENABLED	false
+cron.resync_all_hooks	NOTICE_ON_SUCCESS	false
+cron.resync_all_hooks	RUN_AT_START	false
+cron.resync_all_hooks	SCHEDULE	@every 72h
+cron.resync_all_sshkeys	ENABLED	false
+cron.resync_all_sshkeys	NOTICE_ON_SUCCESS	false
+cron.resync_all_sshkeys	RUN_AT_START	false
+cron.resync_all_sshkeys	SCHEDULE	@every 72h
+cron.resync_all_sshprincipals	ENABLED	false
+cron.resync_all_sshprincipals	NOTICE_ON_SUCCESS	false
+cron.resync_all_sshprincipals	RUN_AT_START	false
+cron.resync_all_sshprincipals	SCHEDULE	@every 72h
+cron.start_schedule_tasks	ENABLED	true
+cron.start_schedule_tasks	NO_SUCCESS_NOTICE	false
+cron.start_schedule_tasks	RUN_AT_START	false
+cron.start_schedule_tasks	SCHEDULE	@every 1m
+cron.stop_endless_tasks	ENABLED	true
+cron.stop_endless_tasks	NO_SUCCESS_NOTICE	false
+cron.stop_endless_tasks	RUN_AT_START	true
+cron.stop_endless_tasks	SCHEDULE	@every 30m
+cron.stop_zombie_tasks	ENABLED	true
+cron.stop_zombie_tasks	NO_SUCCESS_NOTICE	false
+cron.stop_zombie_tasks	RUN_AT_START	true
+cron.stop_zombie_tasks	SCHEDULE	@every 5m
+cron.sync_external_users	ENABLED	true
+cron.sync_external_users	NOTICE_ON_SUCCESS	false
+cron.sync_external_users	RUN_AT_START	false
+cron.sync_external_users	SCHEDULE	@midnight
+cron.sync_external_users	UPDATE_EXISTING	true
+cron.sync_repo_licenses	ENABLED	false
+cron.sync_repo_licenses	NOTICE_ON_SUCCESS	false
+cron.sync_repo_licenses	RUN_AT_START	false
+cron.sync_repo_licenses	SCHEDULE	@annually
+cron.update_checker	ENABLED	true
+cron.update_checker	ENABLE_SUCCESS_NOTICE	false
+cron.update_checker	HTTP_ENDPOINT	https://dl.gitea.com/gitea/version.json
+cron.update_checker	RUN_AT_START	false
+cron.update_checker	SCHEDULE	@every 168h
+cron.update_migration_poster_id	ENABLED	true
+cron.update_migration_poster_id	NOTICE_ON_SUCCESS	false
+cron.update_migration_poster_id	RUN_AT_START	true
+cron.update_migration_poster_id	SCHEDULE	@midnight
+cron.update_mirrors	ENABLED	true
+cron.update_mirrors	NOTICE_ON_SUCCESS	false
+cron.update_mirrors	PULL_LIMIT	50
+cron.update_mirrors	PUSH_LIMIT	50
+cron.update_mirrors	RUN_AT_START	false
+cron.update_mirrors	SCHEDULE	@every 10m
+database	AUTO_MIGRATION	true
+database	CHARSET_COLLATION	; Empty as default, Gitea will try to find a case-sensitive collation. Don't change it unless you clearly know what you need.
+database	CONN_MAX_LIFETIME	3s
+database	DB_RETRIES	10
+database	DB_RETRY_BACKOFF	3s
+database	DB_TYPE	mysql
+database	HOST	127.0.0.1:3306
+database	ITERATE_BUFFER_SIZE	50
+database	LOG_SQL	false
+database	MAX_IDLE_CONNS	2
+database	MAX_OPEN_CONNS	0
+database	NAME	gitea
+database	PASSWD	;Use PASSWD = `your password` for quoting if you use special characters in the password.
+database	PATH	; defaults to data/gitea.db
+database	SCHEMA	
+database	SLOW_QUERY_THRESHOLD	5s
+database	SQLITE_JOURNAL_MODE	; defaults to sqlite database default (often DELETE), can be used to enable WAL mode. https://www.sqlite.org/pragma.html#pragma_journal_mode
+database	SQLITE_TIMEOUT	; Query timeout in milliseconds, defaults to: 20000
+database	SSL_MODE	false
+database	USER	root
+email.incoming	DELETE_HANDLED_MESSAGE	true
+email.incoming	ENABLED	false
+email.incoming	HOST	
+email.incoming	MAILBOX	INBOX
+email.incoming	MAXIMUM_MESSAGE_SIZE	10485760
+email.incoming	PASSWORD	
+email.incoming	PORT	
+email.incoming	REPLY_TO_ADDRESS	
+email.incoming	SKIP_TLS_VERIFY	true
+email.incoming	USERNAME	
+email.incoming	USE_TLS	false
+federation	ALGORITHMS	rsa-sha256, rsa-sha512, ed25519
+federation	DIGEST_ALGORITHM	SHA-256
+federation	ENABLED	false
+federation	GET_HEADERS	(request-target), Date
+federation	MAX_SIZE	4
+federation	POST_HEADERS	(request-target), Date, Digest
+federation	SHARE_USER_STATISTICS	true
+git	BRANCHES_RANGE_SIZE	20
+git	COMMITS_RANGE_SIZE	50
+git	DIFF_RENAME_SIMILARITY_THRESHOLD	50%
+git	DISABLE_CORE_PROTECT_NTFS	false
+git	DISABLE_DIFF_HIGHLIGHT	false
+git	DISABLE_PARTIAL_CLONE	false
+git	ENABLE_AUTO_GIT_WIRE_PROTOCOL	true
+git	GC_ARGS	
+git	HOME_PATH	
+git	LARGE_OBJECT_THRESHOLD	1048576
+git	MAX_GIT_DIFF_FILES	100
+git	MAX_GIT_DIFF_LINES	1000
+git	MAX_GIT_DIFF_LINE_CHARACTERS	5000
+git	PATH	
+git	PULL_REQUEST_PUSH_MESSAGE	true
+git.timeout	GC	60
+git.timeout	MIGRATE	600
+git.timeout	MIRROR	300
+global_lock	SERVICE_CONN_STR	
+global_lock	SERVICE_TYPE	memory
+i18n	LANGS	en-US,zh-CN,zh-HK,zh-TW,de-DE,fr-FR,nl-NL,lv-LV,ru-RU,uk-UA,ja-JP,es-ES,pt-BR,pt-PT,pl-PL,bg-BG,it-IT,fi-FI,tr-TR,cs-CZ,sv-SE,ko-KR,el-GR,fa-IR,hu-HU,id-ID,ml-IN
+i18n	NAMES	English,简体中文,繁體中文（香港）,繁體中文（台灣）,Deutsch,Français,Nederlands,Latviešu,Русский,Українська,日本語,Español,Português do Brasil,Português de Portugal,Polski,Български,Italiano,Suomi,Türkçe,Čeština,Српски,Svenska,한국어,Ελληνικά,فارسی,Magyar nyelv,Bahasa Indonesia,മലയാളം
+indexer	ISSUE_INDEXER_CONN_STR	
+indexer	ISSUE_INDEXER_NAME	gitea_issues
+indexer	ISSUE_INDEXER_PATH	indexers/issues.bleve
+indexer	ISSUE_INDEXER_TYPE	bleve
+indexer	MAX_FILE_SIZE	1048576
+indexer	REPO_INDEXER_CONN_STR	
+indexer	REPO_INDEXER_ENABLED	false
+indexer	REPO_INDEXER_EXCLUDE	
+indexer	REPO_INDEXER_INCLUDE	
+indexer	REPO_INDEXER_NAME	gitea_codes
+indexer	REPO_INDEXER_PATH	indexers/repos.bleve
+indexer	REPO_INDEXER_REPO_TYPES	sources,forks,mirrors,templates
+indexer	REPO_INDEXER_TYPE	bleve
+indexer	STARTUP_TIMEOUT	30s
+indexer	TYPE_BLEVE_MAX_FUZZINESS	0
+lfs	AZURE_BLOB_BASE_PATH	lfs/
+lfs	MINIO_BASE_PATH	lfs/
+lfs	PATH	data/lfs
+lfs	SERVE_DIRECT	false
+lfs	STORAGE_TYPE	local
+lfs_client	BATCH_OPERATION_CONCURRENCY	8
+lfs_client	BATCH_SIZE	20
+log	ACCESS_LOG_TEMPLATE	{{.Ctx.RemoteHost}} - {{.Identity}} {{.Start.Format "[02/Jan/2006:15:04:05 -0700]" }} "{{.Ctx.Req.Method}} {{.Ctx.Req.URL.RequestURI}} {{.Ctx.Req.Proto}}" {{.ResponseWriter.Status}} {{.ResponseWriter.Size}} "{{.Ctx.Req.Referer}}" "{{.Ctx.Req.UserAgent}}"
+log	BUFFER_LEN	10000
+log	ENABLE_SSH_LOG	false
+log	LEVEL	Info
+log	MODE	console
+log	REQUEST_ID_HEADERS	
+log	ROOT_PATH	
+log	STACKTRACE_LEVEL	None
+log.%(WriterMode)	COLORIZE	false
+log.%(WriterMode)	EXPRESSION	
+log.%(WriterMode)	FLAGS	stdflags
+log.%(WriterMode)	LEVEL	
+log.%(WriterMode)	MODE	console/file/conn/...
+log.%(WriterMode)	PREFIX	
+log.conn	ADDR	
+log.conn	PROTOCOL	tcp
+log.conn	RECONNECT	false
+log.conn	RECONNECT_ON_MSG	false
+log.console	STDERR	false
+log.file	COMPRESS	true
+log.file	COMPRESSION_LEVEL	-1
+log.file	DAILY_ROTATE	true
+log.file	FILE_NAME	
+log.file	LOG_ROTATE	true
+log.file	MAX_DAYS	7
+log.file	MAX_SIZE_SHIFT	28
+mailer	CLIENT_CERT_FILE	custom/mailer/cert.pem
+mailer	CLIENT_KEY_FILE	custom/mailer/key.pem
+mailer	EMBED_ATTACHMENT_IMAGES	false
+mailer	ENABLED	false
+mailer	ENABLE_HELO	true
+mailer	ENVELOPE_FROM	
+mailer	FORCE_TRUST_SERVER_CERT	false
+mailer	FROM	
+mailer	FROM_DISPLAY_NAME_FORMAT	{{ .DisplayName }}
+mailer	HELO_HOSTNAME	
+mailer	PASSWD	
+mailer	PROTOCOL	
+mailer	SENDMAIL_ARGS	
+mailer	SENDMAIL_CONVERT_CRLF	true
+mailer	SENDMAIL_PATH	sendmail
+mailer	SENDMAIL_TIMEOUT	5m
+mailer	SEND_AS_PLAIN_TEXT	false
+mailer	SEND_BUFFER_LEN	100
+mailer	SMTP_ADDR	
+mailer	SMTP_PORT	
+mailer	SUBJECT_PREFIX	
+mailer	USER	
+mailer	USE_CLIENT_CERT	false
+markdown	CUSTOM_URL_SCHEMES	
+markdown	ENABLE_MATH	true
+markdown	FILE_EXTENSIONS	.md,.markdown,.mdown,.mkd,.livemd
+markdown	MATH_CODE_BLOCK_DETECTION	
+markdown	RENDER_OPTIONS_COMMENT	short-issue-pattern, new-line-hard-break
+markdown	RENDER_OPTIONS_REPO_FILE	
+markdown	RENDER_OPTIONS_WIKI	short-issue-pattern
+markup	MERMAID_MAX_SOURCE_CHARACTERS	50000
+markup.asciidoc	ENABLED	false
+markup.asciidoc	FILE_EXTENSIONS	.adoc,.asciidoc
+markup.asciidoc	IS_INPUT_FILE	false
+markup.asciidoc	NEED_POST_PROCESS	false
+markup.asciidoc	RENDER_COMMAND	"asciidoc --out-file=- -"
+markup.asciidoc	RENDER_CONTENT_MODE	sanitized
+markup.asciidoc	RENDER_CONTENT_SANDBOX	
+markup.sanitizer.1	ALLOW_ATTR	class
+markup.sanitizer.1	ELEMENT	span
+markup.sanitizer.1	REGEXP	^(info|warning|error)$
+metrics	ENABLED	false
+metrics	ENABLED_ISSUE_BY_LABEL	false
+metrics	ENABLED_ISSUE_BY_REPOSITORY	false
+metrics	TOKEN	
+migrations	ALLOWED_DOMAINS	
+migrations	ALLOW_LOCALNETWORKS	false
+migrations	BLOCKED_DOMAINS	
+migrations	MAX_ATTEMPTS	3
+migrations	RETRY_BACKOFF	3
+mirror	DEFAULT_INTERVAL	8h
+mirror	DISABLE_NEW_PULL	false
+mirror	DISABLE_NEW_PUSH	false
+mirror	ENABLED	true
+mirror	MIN_INTERVAL	10m
+oauth2	ACCESS_TOKEN_EXPIRATION_TIME	3600
+oauth2	CUSTOM_SCHEMES	
+oauth2	DEFAULT_APPLICATIONS	git-credential-oauth, git-credential-manager, tea, gitea-app
+oauth2	ENABLED	true
+oauth2	INVALIDATE_REFRESH_TOKENS	false
+oauth2	JWT_CLAIM_ISSUER	
+oauth2	JWT_SECRET	
+oauth2	JWT_SECRET_URI	file:/etc/gitea/oauth2_jwt_secret
+oauth2	JWT_SIGNING_ALGORITHM	RS256
+oauth2	JWT_SIGNING_PRIVATE_KEY_FILE	jwt/private.pem
+oauth2	MAX_TOKEN_LENGTH	32767
+oauth2	REFRESH_TOKEN_EXPIRATION_TIME	730
+oauth2_client	ACCOUNT_LINKING	login
+oauth2_client	ENABLE_AUTO_REGISTRATION	false
+oauth2_client	OPENID_CONNECT_SCOPES	
+oauth2_client	REGISTER_EMAIL_CONFIRM	
+oauth2_client	UPDATE_AVATAR	false
+oauth2_client	USERNAME	nickname
+openid	BLACKLISTED_URIS	
+openid	ENABLE_OPENID_SIGNIN	true
+openid	WHITELISTED_URIS	
+other	ENABLE_FEED	true
+other	ENABLE_SITEMAP	true
+other	SHOW_FOOTER_POWERED_BY	true
+other	SHOW_FOOTER_TEMPLATE_LOAD_TIME	true
+other	SHOW_FOOTER_VERSION	true
+packages	AZURE_BLOB_BASE_PATH	packages/
+packages	DEFAULT_RPM_SIGN_ENABLED	false
+packages	ENABLED	true
+packages	LIMIT_SIZE_ALPINE	-1
+packages	LIMIT_SIZE_CARGO	-1
+packages	LIMIT_SIZE_CHEF	-1
+packages	LIMIT_SIZE_COMPOSER	-1
+packages	LIMIT_SIZE_CONAN	-1
+packages	LIMIT_SIZE_CONDA	-1
+packages	LIMIT_SIZE_CONTAINER	-1
+packages	LIMIT_SIZE_CRAN	-1
+packages	LIMIT_SIZE_DEBIAN	-1
+packages	LIMIT_SIZE_GENERIC	-1
+packages	LIMIT_SIZE_GO	-1
+packages	LIMIT_SIZE_HELM	-1
+packages	LIMIT_SIZE_MAVEN	-1
+packages	LIMIT_SIZE_NPM	-1
+packages	LIMIT_SIZE_NUGET	-1
+packages	LIMIT_SIZE_PUB	-1
+packages	LIMIT_SIZE_PYPI	-1
+packages	LIMIT_SIZE_RPM	-1
+packages	LIMIT_SIZE_RUBYGEMS	-1
+packages	LIMIT_SIZE_SWIFT	-1
+packages	LIMIT_SIZE_TERRAFORM_STATE	-1
+packages	LIMIT_SIZE_VAGRANT	-1
+packages	LIMIT_TOTAL_OWNER_COUNT	-1
+packages	LIMIT_TOTAL_OWNER_SIZE	-1
+packages	MINIO_BASE_PATH	packages/
+packages	SERVE_DIRECT	false
+packages	STORAGE_TYPE	local
+picture	AVATAR_MAX_FILE_SIZE	1048576
+picture	AVATAR_MAX_HEIGHT	4096
+picture	AVATAR_MAX_ORIGIN_SIZE	262144
+picture	AVATAR_MAX_WIDTH	4096
+picture	AVATAR_RENDERED_SIZE_FACTOR	2
+picture	AVATAR_UPLOAD_PATH	data/avatars
+picture	DISABLE_GRAVATAR	false
+picture	ENABLE_FEDERATED_AVATAR	false
+picture	GRAVATAR_SOURCE	gravatar
+picture	REPOSITORY_AVATAR_FALLBACK	none
+picture	REPOSITORY_AVATAR_FALLBACK_IMAGE	/img/repo_default.png
+picture	REPOSITORY_AVATAR_UPLOAD_PATH	data/repo-avatars
+project	PROJECT_BOARD_BASIC_KANBAN_TYPE	To Do, In Progress, Done
+project	PROJECT_BOARD_BUG_TRIAGE_TYPE	Needs Triage, High Priority, Low Priority, Closed
+proxy	ABANDONED_JOB_TIMEOUT	24h
+proxy	ARTIFACT_RETENTION_DAYS	90
+proxy	DEFAULT_ACTIONS_URL	github
+proxy	ENABLED	true
+proxy	ENDLESS_TASK_TIMEOUT	3h
+proxy	LOG_COMPRESSION	zstd
+proxy	LOG_RETENTION_DAYS	365
+proxy	MAX_CONCURRENT_TASK_PICKS	16
+proxy	MAX_RERUN_ATTEMPTS	50
+proxy	PROXY_ENABLED	false
+proxy	PROXY_HOSTS	
+proxy	PROXY_URL	
+proxy	SCOPED_WORKFLOW_DIRS	.gitea/scoped_workflows
+proxy	SKIP_WORKFLOW_STRINGS	[skip ci],[ci skip],[no ci],[skip actions],[actions skip]
+proxy	WORKFLOW_DIRS	.gitea/workflows,.github/workflows
+proxy	ZOMBIE_TASK_TIMEOUT	10m
+queue	BATCH_LENGTH	20
+queue	CONN_STR	"redis://127.0.0.1:6379/0"
+queue	DATADIR	queues/
+queue	LENGTH	100000
+queue	MAX_WORKERS	; (dynamic)
+queue	QUEUE_NAME	"_queue"
+queue	SET_NAME	"_unique"
+queue	TYPE	persistable-channel
+repo-archive	AZURE_BLOB_BASE_PATH	repo-archive/
+repo-archive	MINIO_BASE_PATH	repo-archive/
+repo-archive	PATH	data/repo-archive
+repo-archive	STORAGE_TYPE	local
+repository	ACCESS_CONTROL_ALLOW_ORIGIN	
+repository	ALLOW_ADOPTION_OF_UNADOPTED_REPOSITORIES	false
+repository	ALLOW_DELETION_OF_UNADOPTED_REPOSITORIES	false
+repository	ALLOW_FORK_INTO_SAME_OWNER	false
+repository	ALLOW_FORK_WITHOUT_MAXIMUM_LIMIT	true
+repository	ANSI_CHARSET	
+repository	DEFAULT_BRANCH	main
+repository	DEFAULT_CLOSE_ISSUES_VIA_COMMITS_IN_ANY_BRANCH	false
+repository	DEFAULT_FORK_REPO_UNITS	repo.code,repo.pulls
+repository	DEFAULT_MIRROR_REPO_UNITS	repo.code,repo.releases,repo.issues,repo.wiki,repo.projects,repo.packages
+repository	DEFAULT_PRIVATE	last
+repository	DEFAULT_PUSH_CREATE_PRIVATE	true
+repository	DEFAULT_REPO_UNITS	repo.code,repo.releases,repo.issues,repo.pulls,repo.wiki,repo.projects,repo.packages,repo.actions
+repository	DEFAULT_TEMPLATE_REPO_UNITS	repo.code,repo.releases,repo.issues,repo.pulls,repo.wiki,repo.projects,repo.packages
+repository	DETECTED_CHARSETS_ORDER	UTF-8, UTF-16BE, UTF-16LE, UTF-32BE, UTF-32LE, ISO-8859, windows-1252, ISO-8859, windows-1250, ISO-8859, ISO-8859, ISO-8859, windows-1253, ISO-8859, windows-1255, ISO-8859, windows-1251, windows-1256, KOI8-R, ISO-8859, windows-1254, Shift_JIS, GB18030, EUC-JP, EUC-KR, Big5, ISO-2022, ISO-2022, ISO-2022, IBM424_rtl, IBM424_ltr, IBM420_rtl, IBM420_ltr
+repository	DISABLED_REPO_UNITS	
+repository	DISABLE_DOWNLOAD_SOURCE_ARCHIVES	false
+repository	DISABLE_HTTP_GIT	false
+repository	DISABLE_MIGRATIONS	false
+repository	DISABLE_STARS	false
+repository	ENABLE_PUSH_CREATE_ORG	false
+repository	ENABLE_PUSH_CREATE_USER	false
+repository	FORCE_PRIVATE	false
+repository	GO_GET_CLONE_URL_PROTOCOL	https
+repository	MAX_CREATION_LIMIT	-1
+repository	ORG_MAX_CREATION_LIMIT	-1
+repository	PREFERRED_LICENSES	Apache License 2.0,MIT License
+repository	PREFIX_ARCHIVE_FILES	true
+repository	ROOT	
+repository	SCRIPT_TYPE	bash
+repository	USER_MAX_CREATION_LIMIT	-1
+repository	USE_COMPAT_SSH_URI	false
+repository.editor	LINE_WRAP_EXTENSIONS	.txt,.md,.markdown,.mdown,.mkd,.livemd,
+repository.issue	LOCK_REASONS	Too heated,Off-topic,Resolved,Spam
+repository.issue	MAX_PINNED	3
+repository.pull-request	ADD_CO_COMMITTER_TRAILERS	true
+repository.pull-request	CLOSE_KEYWORDS	close,closes,closed,fix,fixes,fixed,resolve,resolves,resolved
+repository.pull-request	DEFAULT_DELETE_BRANCH_AFTER_MERGE	false
+repository.pull-request	DEFAULT_MERGE_MESSAGE_ALL_AUTHORS	false
+repository.pull-request	DEFAULT_MERGE_MESSAGE_COMMITS_LIMIT	50
+repository.pull-request	DEFAULT_MERGE_MESSAGE_MAX_APPROVERS	10
+repository.pull-request	DEFAULT_MERGE_MESSAGE_OFFICIAL_APPROVERS_ONLY	true
+repository.pull-request	DEFAULT_MERGE_MESSAGE_SIZE	5120
+repository.pull-request	DEFAULT_MERGE_STYLE	merge
+repository.pull-request	DEFAULT_TITLE_SOURCE	auto
+repository.pull-request	DELAY_CHECK_FOR_INACTIVE_DAYS	7
+repository.pull-request	POPULATE_SQUASH_COMMENT_WITH_COMMIT_MESSAGES	false
+repository.pull-request	REOPEN_KEYWORDS	reopen,reopens,reopened
+repository.pull-request	RETARGET_CHILDREN_ON_MERGE	true
+repository.pull-request	WORK_IN_PROGRESS_PREFIXES	WIP:,[WIP]
+repository.release	ALLOWED_TYPES	
+repository.release	DEFAULT_PAGING_NUM	10
+repository.release	FILE_MAX_SIZE	2048
+repository.release	MAX_FILES	5
+repository.signing	CRUD_ACTIONS	pubkey, twofa, parentsigned
+repository.signing	DEFAULT_TRUST_MODEL	collaborator
+repository.signing	INITIAL_COMMIT	always
+repository.signing	MERGES	pubkey, twofa, basesigned, commitssigned
+repository.signing	SIGNING_EMAIL	
+repository.signing	SIGNING_FORMAT	openpgp
+repository.signing	SIGNING_KEY	default
+repository.signing	SIGNING_NAME	
+repository.signing	TRUSTED_SSH_KEYS	
+repository.signing	WIKI	never
+repository.upload	ALLOWED_TYPES	
+repository.upload	ENABLED	true
+repository.upload	FILE_MAX_SIZE	50
+repository.upload	MAX_FILES	5
+security	ALLOWED_HOST_LIST	external
+security	CONTENT_SECURITY_POLICY_GENERAL	
+security	COOKIE_REMEMBER_NAME	gitea_incredible
+security	COOKIE_USERNAME	gitea_awesome
+security	DISABLE_GIT_HOOKS	true
+security	DISABLE_QUERY_AUTH_TOKEN	false
+security	DISABLE_WEBHOOKS	false
+security	IMPORT_LOCAL_PATHS	false
+security	INSTALL_LOCK	false
+security	INTERNAL_TOKEN	
+security	INTERNAL_TOKEN_URI	file:/etc/gitea/internal_token
+security	LOGIN_REMEMBER_DAYS	31
+security	MIN_PASSWORD_LENGTH	8
+security	ONLY_ALLOW_PUSH_IF_GITEA_ENVIRONMENT_SET	true
+security	PASSWORD_CHECK_PWN	false
+security	PASSWORD_COMPLEXITY	off
+security	PASSWORD_HASH_ALGO	pbkdf2
+security	REVERSE_PROXY_AUTHENTICATION_EMAIL	X-WEBAUTH-EMAIL
+security	REVERSE_PROXY_AUTHENTICATION_FULL_NAME	X-WEBAUTH-FULLNAME
+security	REVERSE_PROXY_AUTHENTICATION_USER	X-WEBAUTH-USER
+security	REVERSE_PROXY_LIMIT	1
+security	REVERSE_PROXY_LOGOUT_REDIRECT	
+security	REVERSE_PROXY_TRUSTED_PROXIES	127.0.0.0/8,::1/128
+security	SECRET_KEY	
+security	SECRET_KEY_URI	file:/etc/gitea/secret_key
+security	SUCCESSFUL_TOKENS_CACHE_SIZE	20
+security	TWO_FACTOR_AUTH	
+security	X_CONTENT_TYPE_OPTIONS	nosniff
+security	X_FRAME_OPTIONS	SAMEORIGIN
+server	ACME_ACCEPTTOS	false
+server	ACME_CA_ROOT	
+server	ACME_DIRECTORY	https
+server	ACME_EMAIL	
+server	ACME_URL	
+server	ALLOW_GRACEFUL_RESTARTS	true
+server	APP_DATA_PATH	data
+server	APP_TEMP_PATH	
+server	BUILTIN_SSH_SERVER_USER	
+server	CERT_FILE	https/cert.pem
+server	DISABLE_SSH	false
+server	DOMAIN	localhost
+server	ENABLE_ACME	false
+server	ENABLE_GZIP	false
+server	ENABLE_PPROF	false
+server	GRACEFUL_HAMMER_TIME	60s
+server	HTTP_ADDR	0.0.0.0
+server	HTTP_PORT	3000
+server	KEY_FILE	https/key.pem
+server	LANDING_PAGE	home
+server	LFS_ALLOW_PURE_SSH	false
+server	LFS_HTTP_AUTH_EXPIRY	24h
+server	LFS_JWT_SECRET	
+server	LFS_JWT_SECRET_URI	file:/etc/gitea/lfs_jwt_secret
+server	LFS_LOCKS_PAGING_NUM	50
+server	LFS_MAX_BATCH_SIZE	0
+server	LFS_MAX_FILE_SIZE	0
+server	LFS_START_SERVER	false
+server	LOCAL_ROOT_URL	
+server	LOCAL_USE_PROXY_PROTOCOL	
+server	MINIMUM_KEY_SIZE_CHECK	false
+server	PER_WRITE_PER_KB_TIMEOUT	30s
+server	PER_WRITE_TIMEOUT	30s
+server	PORT_TO_REDIRECT	80
+server	PPROF_DATA_PATH	data/tmp/pprof
+server	PROTOCOL	http
+server	PROXY_PROTOCOL_ACCEPT_UNKNOWN	false
+server	PROXY_PROTOCOL_HEADER_TIMEOUT	5s
+server	PROXY_PROTOCOL_TLS_BRIDGING	false
+server	PUBLIC_URL_DETECTION	auto
+server	REDIRECTOR_USE_PROXY_PROTOCOL	
+server	REDIRECT_OTHER_PORT	false
+server	ROOT_URL	
+server	SSH_AUTHORIZED_KEYS_BACKUP	false
+server	SSH_AUTHORIZED_PRINCIPALS_ALLOW	email, username
+server	SSH_AUTHORIZED_PRINCIPALS_BACKUP	true
+server	SSH_CREATE_AUTHORIZED_KEYS_FILE	true
+server	SSH_CREATE_AUTHORIZED_PRINCIPALS_FILE	true
+server	SSH_DOMAIN	
+server	SSH_EXPOSE_ANONYMOUS	false
+server	SSH_LISTEN_HOST	
+server	SSH_LISTEN_PORT	
+server	SSH_PER_WRITE_PER_KB_TIMEOUT	30s
+server	SSH_PER_WRITE_TIMEOUT	30s
+server	SSH_PORT	22
+server	SSH_ROOT_PATH	
+server	SSH_SERVER_CIPHERS	
+server	SSH_SERVER_HOST_KEYS	ssh/gitea.rsa, ssh/gogs.rsa
+server	SSH_SERVER_KEY_EXCHANGES	
+server	SSH_SERVER_MACS	
+server	SSH_SERVER_USE_PROXY_PROTOCOL	false
+server	SSH_TRUSTED_USER_CA_KEYS	
+server	SSH_TRUSTED_USER_CA_KEYS_FILENAME	
+server	SSH_USER	
+server	SSL_CIPHER_SUITES	; Will default to "ecdhe_ecdsa_with_aes_256_gcm_sha384,ecdhe_rsa_with_aes_256_gcm_sha384,ecdhe_ecdsa_with_aes_128_gcm_sha256,ecdhe_rsa_with_aes_128_gcm_sha256,ecdhe_ecdsa_with_chacha20_poly1305,ecdhe_rsa_with_chacha20_poly1305" if aes is supported by hardware, otherwise chacha will be first.
+server	SSL_CURVE_PREFERENCES	X25519,P256
+server	SSL_MAX_VERSION	
+server	SSL_MIN_VERSION	TLSv1.2
+server	STARTUP_TIMEOUT	0
+server	START_SSH_SERVER	false
+server	STATIC_CACHE_TIME	6h
+server	STATIC_ROOT_PATH	; Will default to the built-in value _`StaticRootPath`_
+server	STATIC_URL_PREFIX	
+server	UNIX_SOCKET_PERMISSION	666
+server	USE_PROXY_PROTOCOL	false
+server	USE_SUB_URL_PATH	false
+service	ACTIVE_CODE_LIVE_MINUTES	180
+service	ALLOWED_USER_VISIBILITY_MODES	public,limited,private
+service	ALLOW_CROSS_REPOSITORY_DEPENDENCIES	true
+service	ALLOW_ONLY_EXTERNAL_REGISTRATION	false
+service	ALLOW_ONLY_INTERNAL_REGISTRATION	false
+service	AUTO_WATCH_NEW_REPOS	true
+service	AUTO_WATCH_ON_CHANGES	false
+service	CAPTCHA_TYPE	image
+service	CF_TURNSTILE_SECRET	
+service	CF_TURNSTILE_SITEKEY	
+service	DEFAULT_ALLOW_CREATE_ORGANIZATION	true
+service	DEFAULT_ALLOW_ONLY_CONTRIBUTORS_TO_TRACK_TIME	true
+service	DEFAULT_ENABLE_DEPENDENCIES	true
+service	DEFAULT_ENABLE_TIMETRACKING	true
+service	DEFAULT_KEEP_EMAIL_PRIVATE	false
+service	DEFAULT_ORG_MEMBER_VISIBLE	false
+service	DEFAULT_ORG_VISIBILITY	public
+service	DEFAULT_USER_IS_RESTRICTED	false
+service	DEFAULT_USER_VISIBILITY	public
+service	DISABLE_REGISTRATION	false
+service	EMAIL_DOMAIN_ALLOWLIST	
+service	EMAIL_DOMAIN_BLOCKLIST	
+service	ENABLE_BASIC_AUTHENTICATION	true
+service	ENABLE_CAPTCHA	false
+service	ENABLE_NOTIFY_MAIL	false
+service	ENABLE_PASSKEY_AUTHENTICATION	true
+service	ENABLE_PASSWORD_SIGNIN_FORM	true
+service	ENABLE_REVERSE_PROXY_AUTHENTICATION	false
+service	ENABLE_REVERSE_PROXY_AUTHENTICATION_API	false
+service	ENABLE_REVERSE_PROXY_AUTO_REGISTRATION	false
+service	ENABLE_REVERSE_PROXY_EMAIL	false
+service	ENABLE_REVERSE_PROXY_FULL_NAME	false
+service	ENABLE_TIMETRACKING	true
+service	ENABLE_USER_HEATMAP	true
+service	HCAPTCHA_SECRET	
+service	HCAPTCHA_SITEKEY	
+service	MCAPTCHA_SECRET	
+service	MCAPTCHA_SITEKEY	
+service	MCAPTCHA_URL	https://demo.mcaptcha.org
+service	NO_REPLY_ADDRESS	; noreply.<DOMAIN>
+service	RECAPTCHA_SECRET	
+service	RECAPTCHA_SITEKEY	
+service	RECAPTCHA_URL	https://www.google.com/recaptcha/
+service	REGISTER_EMAIL_CONFIRM	false
+service	REGISTER_MANUAL_CONFIRM	false
+service	REQUIRE_CAPTCHA_FOR_LOGIN	false
+service	REQUIRE_SIGNIN_VIEW	false
+service	RESET_PASSWD_CODE_LIVE_MINUTES	180
+service	SHOW_MILESTONES_DASHBOARD_PAGE	true
+service	SHOW_REGISTRATION_BUTTON	true
+service	USER_DELETE_WITH_COMMENTS_MAX_TIME	0
+service	VALID_SITE_URL_SCHEMES	http,https
+service.explore	DISABLE_CODE_PAGE	false
+service.explore	DISABLE_ORGANIZATIONS_PAGE	false
+service.explore	DISABLE_USERS_PAGE	false
+service.explore	REQUIRE_SIGNIN_VIEW	false
+session	COOKIE_NAME	i_like_gitea
+session	COOKIE_SECURE	
+session	GC_INTERVAL_TIME	86400
+session	PROVIDER	memory
+session	PROVIDER_CONFIG	data/sessions
+session	SAME_SITE	lax
+session	SESSION_LIFE_TIME	86400
+ssh.minimum_key_sizes	DSA	-1
+ssh.minimum_key_sizes	ECDSA	256
+ssh.minimum_key_sizes	ED25519	256
+ssh.minimum_key_sizes	RSA	3071
+storage	STORAGE_TYPE	local
+storage.actions_log	STORAGE_TYPE	local
+storage.azureblob	AZURE_BLOB_ACCOUNT_KEY	
+storage.azureblob	AZURE_BLOB_ACCOUNT_NAME	
+storage.azureblob	AZURE_BLOB_CONTAINER	gitea
+storage.azureblob	AZURE_BLOB_ENDPOINT	
+storage.azureblob	STORAGE_TYPE	azureblob
+storage.minio	MINIO_ACCESS_KEY_ID	
+storage.minio	MINIO_BUCKET	gitea
+storage.minio	MINIO_BUCKET_LOOKUP_TYPE	auto
+storage.minio	MINIO_ENDPOINT	localhost:9000
+storage.minio	MINIO_IAM_ENDPOINT	
+storage.minio	MINIO_INSECURE_SKIP_VERIFY	false
+storage.minio	MINIO_LOCATION	us-east-1
+storage.minio	MINIO_SECRET_ACCESS_KEY	
+storage.minio	MINIO_USE_SSL	false
+storage.minio	STORAGE_TYPE	minio
+storage.packages	STORAGE_TYPE	local
+storage.repo-archive	STORAGE_TYPE	local
+time	DEFAULT_UI_LOCATION	
+ui	AMBIGUOUS_UNICODE_DETECTION	true
+ui	CODE_COMMENT_LINES	4
+ui	CUSTOM_EMOJIS	gitea, codeberg, gitlab, git, github, gogs
+ui	DEFAULT_SHOW_FULL_NAME	false
+ui	DEFAULT_THEME	gitea-auto
+ui	ENABLED_EMOJIS	
+ui	EXPLORE_PAGING_DEFAULT_SORT	recentupdate
+ui	EXPLORE_PAGING_NUM	20
+ui	FEED_MAX_COMMIT_NUM	5
+ui	FEED_PAGING_NUM	20
+ui	FILE_ICON_THEME	material
+ui	FOLDER_ICON_THEME	basic
+ui	GRAPH_MAX_COMMIT_NUM	100
+ui	ISSUE_PAGING_NUM	20
+ui	MAX_DISPLAY_FILE_SIZE	8388608
+ui	ONLY_SHOW_RELEVANT_REPOS	false
+ui	PREFERRED_TIMESTAMP_TENSE	mixed
+ui	REACTIONS	+1, -1, laugh, hooray, confused, heart, rocket, eyes
+ui	REACTION_MAX_USER_NUM	10
+ui	SEARCH_REPO_DESCRIPTION	true
+ui	SHOW_USER_EMAIL	true
+ui	SITEMAP_PAGING_NUM	20
+ui	THEMES	
+ui.admin	NOTICE_PAGING_NUM	25
+ui.admin	ORG_PAGING_NUM	50
+ui.admin	REPO_PAGING_NUM	50
+ui.admin	USER_PAGING_NUM	50
+ui.csv	MAX_FILE_SIZE	524288
+ui.csv	MAX_ROWS	2500
+ui.meta	AUTHOR	Gitea - Git with a cup of tea
+ui.meta	DESCRIPTION	Gitea (Git with a cup of tea) is a painless self-hosted Git service written in Go
+ui.meta	KEYWORDS	go,git,self-hosted,gitea
+ui.notification	EVENT_SOURCE_UPDATE_TIME	10s
+ui.notification	MAX_TIMEOUT	60s
+ui.notification	MIN_TIMEOUT	10s
+ui.notification	TIMEOUT_STEP	10s
+ui.svg	ENABLE_RENDER	true
+ui.user	ORG_PAGING_NUM	15
+ui.user	REPO_PAGING_NUM	15
+webhook	DELIVER_TIMEOUT	5
+webhook	PAGING_NUM	10
+webhook	PROXY_HOSTS	
+webhook	PROXY_URL	
+webhook	QUEUE_LENGTH	1000
+webhook	SKIP_TLS_VERIFY	false
